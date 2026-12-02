@@ -11,3 +11,12 @@ The program simulates an order management system, allowing users to register a c
 - Encapsulation
 - LocalDate and LocalDateTime
 - DateTimeFormatter
+
+
+## UML Diagram
+
+![UML Diagram](images/order-system.png)
+
+## Program Output
+
+![Program Output](images/order-system-summary.png)

@@ -11,3 +11,12 @@ O programa simula um sistema de pedidos, permitindo cadastrar um cliente, criar 
 - Encapsulamento
 - LocalDate e LocalDateTime
 - DateTimeFormatter
+
+
+## UML Diagram
+
+![UML Diagram](images/order-system.png)
+
+## Program Output
+
+![Program Output](images/order-system-summary.png)
